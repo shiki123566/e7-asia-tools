@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">E7 亚服工具</string>
+    <string name="title_activity_main">E7 亚服工具</string>
+    <string name="package_name">app.e7.asia.tool</string>
+    <string name="custom_url_scheme">app.e7.asia.tool</string>
+</resources>
